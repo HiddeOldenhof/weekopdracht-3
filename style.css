@@ -11,3 +11,9 @@ h3 {
   color:rgb(20, 84, 212); font-size:1rem; font-family: Georgia;
 }
  
+nav ul li {
+        list-style-type: none;
+        display: inline;
+        margin-right: 10px;
+        margin-left: 10px;
+    }
