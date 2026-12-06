@@ -17,6 +17,8 @@ nav ul li {
         margin-right: 10px;
         margin-left: 10px;
     }
-header {
-  background color: red;
+nav ul {
+    background-color: tomato; /* achtergrondkleur */
+    border-style: solid;
+    border-color: MediumVioletRed;
 }
