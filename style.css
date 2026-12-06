@@ -10,6 +10,9 @@ h3 {
  p {
   color:rgb(20, 84, 212); font-size:1rem; font-family: Georgia;
 }
+body {
+  font-family:vendana;
+}
  
 nav ul li {
         list-style-type: none;
