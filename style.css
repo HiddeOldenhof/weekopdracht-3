@@ -17,3 +17,6 @@ nav ul li {
         margin-right: 10px;
         margin-left: 10px;
     }
+nav {
+  background color: red;
+}
