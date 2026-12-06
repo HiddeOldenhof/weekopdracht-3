@@ -1,18 +1,16 @@
 h1 {
-  color:rgb(0, 128, 128); font-size:2rem; font-family: Georgia;
+  color:rgb(0, 128, 128); font-size:2rem; font-family: Arial;
 }
 h2 {
-  color:rgb(0, 128, 128); font-size:2rem; font-family: Georgia;
+  color:rgb(0, 128, 128); font-size:2rem; font-family: Arial;
 }
 h3 {
-  color:rgb(0, 128, 128); font-size:2rem; font-family: Georgia;
+  color:rgb(0, 128, 128); font-size:2rem; font-family: Arial;
 }
  p {
   color:rgb(20, 84, 212); font-size:1rem; font-family: Arial;
 }
-body {
-  font-family: Arial;
-}
+
  
 nav ul li {
         list-style-type: none;
